@@ -12,4 +12,3 @@ Para el desarrollo de la práctica el grupo se compone únicamente por el alumno
 3. [**Datos originales**](https://github.com/JJReyes91/PRAC2/blob/master/Datos%20origen.zip): Archivo **_.csv_** con los datos originales.
 4. [**Datos tratados**](https://github.com/JJReyes91/PRAC2/blob/master/Datos%20tratados.rar): Archivo **_.csv_** con los datos analizados.
 
-## Enlace web Github
